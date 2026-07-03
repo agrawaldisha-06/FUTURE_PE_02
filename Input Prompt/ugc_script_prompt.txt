@@ -1,0 +1,10 @@
+Act as a professional UGC (User Generated Content) creator. Write a complete 30-second video ad script for the "TerraSip Smart Eco-Friendly Bamboo Water Bottle" using the standard "Problem-Solution-CTA" framework.
+
+The tone must feel authentic, raw, and relatable—like a friend talking directly to their phone camera, not a polished corporate commercial.
+
+Please format the script into a clear table with the following columns:
+1. Scene/Time (e.g., 0-5s)
+2. Visual Cues (What the creator is doing on screen and text overlays)
+3. Audio/Voiceover (The exact words the creator speaks)
+
+Ensure the script highlights the main problem (carrying boring plastic bottles or drinking tea that went cold) and shows the solution clearly before ending with a strong Call-to-Action.
